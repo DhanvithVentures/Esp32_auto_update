@@ -1,5 +1,5 @@
 {
-  "version": "1.11.4",
-  "firmware": "https://raw.githubusercontent.com/DhanvithVentures/Esp32_auto_update/ota-test/test3g4_r45_release.bin",
-  "md5": "3e6e5f920697818bffb7fe0cb7fa0cd7"
+  "version": "1.5t2",
+  "firmware": "https://raw.githubusercontent.com/DhanvithVentures/Esp32_auto_update/ota-test/R45.ino.bin",
+  "md5": "747a045b6f2c30199cea66ac05623219"
 }
