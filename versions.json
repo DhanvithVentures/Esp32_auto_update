@@ -1,5 +1,5 @@
 {
-  "version": "1.11.4",
+  "version": "1.11.5",
   "firmware": "https://raw.githubusercontent.com/DhanvithVentures/Esp32_auto_update/main/R45.ino.bin",
-  "md5": "3e6e5f920697818bffb7fe0cb7fa0cd7"
+  "md5": "5d577e9e6c5032c92d07a71d5d1ea122"
 }
